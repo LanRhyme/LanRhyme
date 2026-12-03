@@ -8,39 +8,39 @@
     <mask id="rect-mask">
       <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
     </mask>
-    <rect mask="url(#rect-mask)" x="0.00" y="0" width="172.42" height="8" fill="#A97BFF"/>
-    <rect mask="url(#rect-mask)" x="172.42" y="0" width="26.44" height="8" fill="#3572A5"/>
-    <rect mask="url(#rect-mask)" x="198.86" y="0" width="25.57" height="8" fill="#f34b7d"/>
-    <rect mask="url(#rect-mask)" x="224.43" y="0" width="10.21" height="8" fill="#3178c6"/>
-    <rect mask="url(#rect-mask)" x="234.64" y="0" width="10.00" height="8" fill="#41b883"/>
-    <rect mask="url(#rect-mask)" x="243.81" y="0" width="10.00" height="8" fill="#00B4AB"/>
+    <rect mask="url(#rect-mask)" x="0.00" y="0" width="172.07" height="8" fill="#A97BFF"/>
+    <rect mask="url(#rect-mask)" x="172.07" y="0" width="26.97" height="8" fill="#f34b7d"/>
+    <rect mask="url(#rect-mask)" x="199.04" y="0" width="25.91" height="8" fill="#3572A5"/>
+    <rect mask="url(#rect-mask)" x="224.95" y="0" width="10.00" height="8" fill="#3178c6"/>
+    <rect mask="url(#rect-mask)" x="234.95" y="0" width="10.00" height="8" fill="#41b883"/>
+    <rect mask="url(#rect-mask)" x="243.93" y="0" width="10.00" height="8" fill="#00B4AB"/>
     <g transform="translate(25, 25)">
       <g transform="translate(0, 0)">
         <g transform="translate(0, 0)">
           <circle cx="5" cy="6" r="5" fill="#A97BFF"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Kotlin 68.97%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Kotlin 68.83%</text>
         </g>
         <g transform="translate(0, 25)">
-          <circle cx="5" cy="6" r="5" fill="#3572A5"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Python 10.58%</text>
+          <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">C++ 10.79%</text>
         </g>
         <g transform="translate(0, 50)">
-          <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">C++ 10.23%</text>
+          <circle cx="5" cy="6" r="5" fill="#3572A5"/>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Python 10.36%</text>
         </g>
       </g>
       <g transform="translate(150, 0)">
         <g transform="translate(0, 0)">
           <circle cx="5" cy="6" r="5" fill="#3178c6"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">TypeScript 4.08%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">TypeScript 4.00%</text>
         </g>
         <g transform="translate(0, 25)">
           <circle cx="5" cy="6" r="5" fill="#41b883"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Vue 3.67%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Vue 3.59%</text>
         </g>
         <g transform="translate(0, 50)">
           <circle cx="5" cy="6" r="5" fill="#00B4AB"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Dart 2.47%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Dart 2.42%</text>
         </g>
       </g>
     </g>
