@@ -8,21 +8,21 @@
     <mask id="rect-mask">
       <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
     </mask>
-    <rect mask="url(#rect-mask)" x="0.00" y="0" width="172.07" height="8" fill="#A97BFF"/>
-    <rect mask="url(#rect-mask)" x="172.07" y="0" width="26.97" height="8" fill="#f34b7d"/>
-    <rect mask="url(#rect-mask)" x="199.04" y="0" width="25.91" height="8" fill="#3572A5"/>
-    <rect mask="url(#rect-mask)" x="224.95" y="0" width="10.00" height="8" fill="#3178c6"/>
-    <rect mask="url(#rect-mask)" x="234.95" y="0" width="10.00" height="8" fill="#41b883"/>
-    <rect mask="url(#rect-mask)" x="243.93" y="0" width="10.00" height="8" fill="#00B4AB"/>
+    <rect mask="url(#rect-mask)" x="0.00" y="0" width="172.12" height="8" fill="#A97BFF"/>
+    <rect mask="url(#rect-mask)" x="172.12" y="0" width="26.95" height="8" fill="#f34b7d"/>
+    <rect mask="url(#rect-mask)" x="199.07" y="0" width="25.90" height="8" fill="#3572A5"/>
+    <rect mask="url(#rect-mask)" x="224.97" y="0" width="10.00" height="8" fill="#3178c6"/>
+    <rect mask="url(#rect-mask)" x="234.97" y="0" width="10.00" height="8" fill="#41b883"/>
+    <rect mask="url(#rect-mask)" x="243.95" y="0" width="10.00" height="8" fill="#00B4AB"/>
     <g transform="translate(25, 25)">
       <g transform="translate(0, 0)">
         <g transform="translate(0, 0)">
           <circle cx="5" cy="6" r="5" fill="#A97BFF"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Kotlin 68.83%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Kotlin 68.85%</text>
         </g>
         <g transform="translate(0, 25)">
           <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">C++ 10.79%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">C++ 10.78%</text>
         </g>
         <g transform="translate(0, 50)">
           <circle cx="5" cy="6" r="5" fill="#3572A5"/>
