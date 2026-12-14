@@ -8,39 +8,39 @@
     <mask id="rect-mask">
       <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
     </mask>
-    <rect mask="url(#rect-mask)" x="0.00" y="0" width="173.19" height="8" fill="#A97BFF"/>
-    <rect mask="url(#rect-mask)" x="173.19" y="0" width="24.31" height="8" fill="#f34b7d"/>
-    <rect mask="url(#rect-mask)" x="197.50" y="0" width="22.61" height="8" fill="#3572A5"/>
-    <rect mask="url(#rect-mask)" x="220.11" y="0" width="13.94" height="8" fill="#355570"/>
-    <rect mask="url(#rect-mask)" x="234.05" y="0" width="10.00" height="8" fill="#3178c6"/>
-    <rect mask="url(#rect-mask)" x="242.46" y="0" width="10.00" height="8" fill="#41b883"/>
+    <rect mask="url(#rect-mask)" x="0.00" y="0" width="174.98" height="8" fill="#A97BFF"/>
+    <rect mask="url(#rect-mask)" x="174.98" y="0" width="23.77" height="8" fill="#f34b7d"/>
+    <rect mask="url(#rect-mask)" x="198.75" y="0" width="22.11" height="8" fill="#3572A5"/>
+    <rect mask="url(#rect-mask)" x="220.86" y="0" width="13.59" height="8" fill="#355570"/>
+    <rect mask="url(#rect-mask)" x="234.45" y="0" width="10.00" height="8" fill="#3178c6"/>
+    <rect mask="url(#rect-mask)" x="242.64" y="0" width="10.00" height="8" fill="#41b883"/>
     <g transform="translate(25, 25)">
       <g transform="translate(0, 0)">
         <g transform="translate(0, 0)">
           <circle cx="5" cy="6" r="5" fill="#A97BFF"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Kotlin 69.28%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Kotlin 69.99%</text>
         </g>
         <g transform="translate(0, 25)">
           <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">C++ 9.72%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">C++ 9.51%</text>
         </g>
         <g transform="translate(0, 50)">
           <circle cx="5" cy="6" r="5" fill="#3572A5"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Python 9.04%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Python 8.84%</text>
         </g>
       </g>
       <g transform="translate(150, 0)">
         <g transform="translate(0, 0)">
           <circle cx="5" cy="6" r="5" fill="#355570"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">GDScript 5.58%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">GDScript 5.44%</text>
         </g>
         <g transform="translate(0, 25)">
           <circle cx="5" cy="6" r="5" fill="#3178c6"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">TypeScript 3.36%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">TypeScript 3.28%</text>
         </g>
         <g transform="translate(0, 50)">
           <circle cx="5" cy="6" r="5" fill="#41b883"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Vue 3.02%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">Vue 2.94%</text>
         </g>
       </g>
     </g>
