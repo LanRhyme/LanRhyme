@@ -10,10 +10,10 @@
     </mask>
     <rect mask="url(#rect-mask)" x="0.00" y="0" width="175.85" height="8" fill="#A97BFF"/>
     <rect mask="url(#rect-mask)" x="175.85" y="0" width="23.47" height="8" fill="#f34b7d"/>
-    <rect mask="url(#rect-mask)" x="199.32" y="0" width="21.91" height="8" fill="#3572A5"/>
-    <rect mask="url(#rect-mask)" x="221.23" y="0" width="13.41" height="8" fill="#355570"/>
-    <rect mask="url(#rect-mask)" x="234.64" y="0" width="10.00" height="8" fill="#3178c6"/>
-    <rect mask="url(#rect-mask)" x="242.73" y="0" width="10.00" height="8" fill="#41b883"/>
+    <rect mask="url(#rect-mask)" x="199.32" y="0" width="21.92" height="8" fill="#3572A5"/>
+    <rect mask="url(#rect-mask)" x="221.24" y="0" width="13.41" height="8" fill="#355570"/>
+    <rect mask="url(#rect-mask)" x="234.65" y="0" width="10.00" height="8" fill="#3178c6"/>
+    <rect mask="url(#rect-mask)" x="242.74" y="0" width="10.00" height="8" fill="#41b883"/>
     <g transform="translate(25, 25)">
       <g transform="translate(0, 0)">
         <g transform="translate(0, 0)">
@@ -32,7 +32,7 @@
       <g transform="translate(150, 0)">
         <g transform="translate(0, 0)">
           <circle cx="5" cy="6" r="5" fill="#355570"/>
-          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">GDScript 5.37%</text>
+          <text x="15" y="10" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#e8f0d8">GDScript 5.36%</text>
         </g>
         <g transform="translate(0, 25)">
           <circle cx="5" cy="6" r="5" fill="#3178c6"/>
